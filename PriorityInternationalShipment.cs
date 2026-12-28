@@ -1,0 +1,17 @@
+using System;
+
+namespace ConsoleApp1;
+
+public class PriorityInternationalShipment : InternationalShipment
+{
+    public PriorityInternationalShipment(string DestinationCountry, double CustomFee, string trackingCode, string description, double weight, double deliveryFee, DeliveryAddress destination) : base(DestinationCountry, CustomFee, trackingCode, description, weight, deliveryFee, destination)
+    {
+    }
+
+    public sealed override void GenerateCustomsReport()
+    {
+        base.GenerateCustomsReport();
+    }
+
+}
+
